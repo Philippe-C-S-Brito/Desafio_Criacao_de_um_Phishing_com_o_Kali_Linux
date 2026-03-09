@@ -43,19 +43,19 @@ Abaixo, detalho o fluxo de configuração e execução do ataque no terminal do 
 Ao executar o `setoolkit` com privilégios de root, acessamos o menu principal e selecionamos a opção de ataques focados em engenharia social.
 * **Comando/Opção:** `1) Social-Engineering Attacks`
 
-![Menu Principal SET](imagens/selecionando_engenharia_social.jpg)
+![Menu Principal SET](imagens/selecionando_engenharia_social.png)
 
 ### 2. Selecionando o Vetor de Ataque Web
 Como o objetivo é clonar uma página da internet, direcionamos o ataque para aplicações web.
 * **Comando/Opção:** `2) Website Attack Vectors`
 
-![Vetor Web](imagens/selecionando_website_attack_vectors.jpg)
+![Vetor Web](imagens/selecionando_website_attack_vectors.png)
 
 ### 3. Configurando o Coletor de Credenciais (Credential Harvester)
 Esta técnica permite hospedar a página clonada na máquina do atacante e interceptar os dados submetidos pelo usuário na página falsa.
 * **Comando/Opção:** `3) Credential Harvester Attack Method`
 
-![Credential Harvester](imagens/selecionando_credential_attack.jpg)
+![Credential Harvester](imagens/selecionando_credential_attack.png)
 
 ### 4. Clonando o Site Alvo
 Optamos por clonar o site diretamente a partir de sua URL original, garantindo a fidelidade visual da página para enganar a vítima.
@@ -66,7 +66,7 @@ Optamos por clonar o site diretamente a partir de sua URL original, garantindo a
 ### 5. Configuração de IP e Definição da URL
 Nesta etapa, definimos o endereço IP da máquina atacante (para onde os dados da requisição POST serão enviados) e informamos a URL do alvo que será clonado (neste caso, `http://www.facebook.com/`).
 
-![Configuração de IP](imagens/configurando_ip.jpg)
+![Configuração de IP](imagens/configurando_ip.png)
 ![Clonando o Site](imagens/clonando_site.png)
 
 O `setoolkit` inicia o serviço na porta 80 e aguarda a interação da vítima.
@@ -76,11 +76,11 @@ O `setoolkit` inicia o serviço na porta 80 e aguarda a interação da vítima.
 ### 6. Captura e Análise de Tráfego
 Quando a "vítima" acessa o IP do atacante através do navegador e insere suas credenciais, o servidor Apache embutido no SET intercepta a requisição. A ferramenta exibe as requisições HTTP GET iniciais e, posteriormente, captura os dados trafegados via método POST.
 
-![Acesso da Vítima](imagens/acesso_capturado.jpg)
+![Acesso da Vítima](imagens/acesso_capturado.png)
 
 O terminal extrai os parâmetros do formulário identificando campos correspondentes a "usuário" e "senha", demonstrando o comprometimento dos dados.
 
-![Credenciais Capturadas](imagens/captura_realizada.jpg)
+![Credenciais Capturadas](imagens/captura_realizada.png)
 
 ---
 
